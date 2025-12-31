@@ -1,4 +1,7 @@
-.if .def(cbmbasic1)
+.if .def(retrocpu)
+RETROCPU := 1
+.include "defines_retrocpu.s"
+.elseif .def(cbmbasic1)
 CBM1 := 1
 .include "defines_cbm1.s"
 .elseif .def(osi)
